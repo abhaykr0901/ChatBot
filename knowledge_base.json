@@ -1,0 +1,132 @@
+{
+  "college": {
+    "name": "Indian Institute of Technology Delhi",
+    "short_name": "IIT Delhi",
+    "location": "Hauz Khas, New Delhi, India",
+    "website": "https://home.iitd.ac.in",
+    "admin_email": "See Contact page on the official website",
+    "scope_note": "This chatbot provides detailed information for IIT Delhi from its built-in knowledge base, and uses live web-search (RAG) to provide information for any other college or university the user enters."
+  },
+  "courses": {
+    "undergraduate": [
+      "B.Tech (multiple branches: CSE, EE, ME, CE, CH, MT, TT, EP, etc.)",
+      "B.Des",
+      "B.S. (Interdisciplinary programmes where applicable)"
+    ],
+    "postgraduate": [
+      "M.Tech / M.S. / M.Des / MPP / MBA and other PG programmes",
+      "Ph.D. (full-time and part-time)"
+    ],
+    "doctoral": [
+      "Ph.D. across engineering, sciences, humanities & social sciences"
+    ]
+  },
+  "fees": {
+    "currency": "INR",
+    "tuition_per_year": 200000,
+    "tuition_note": "IITs charge tuition per semester; total annual tuition depends on the income category (JoSAA / IIT norms) and is updated each admission cycle. The amount shown is a rounded indicative annual figure for general planning - confirm semester-wise values in the official IIT Delhi fee notice for your admission year.",
+    "hostel_per_year": 60000,
+    "hostel_note": "Hostel rent and related charges vary by hostel and year; mess is billed separately (typical annual mess cost is often in the tens of thousands of rupees depending on the plan).",
+    "other_charges_note": "One-time deposits, insurance, examination, and other institute charges may apply as per the fee circular.",
+    "scholarships": [
+      "Merit-cum-means and other scholarships as per IIT / national norms (see IIT Delhi notices)",
+      "Fee waiver / remission categories by income slab as per JoSAA counselling rules",
+      "Institute / external fellowships for PG and Ph.D. students where applicable"
+    ]
+  },
+  "placements": {
+    "currency": "INR",
+    "average_package": 2190000,
+    "median_package": 1950000,
+    "highest_package": 24000000,
+    "highest_package_note": "Very high figures often include international compensation or stock components; domestic and median offers are typically lower. Treat as headline, not typical.",
+    "placement_rate_percent": 95,
+    "top_recruiters": [
+      "Microsoft",
+      "Google",
+      "Amazon",
+      "Goldman Sachs",
+      "Texas Instruments",
+      "BCG",
+      "Samsung",
+      "Oracle"
+    ],
+    "notes": "Placement statistics vary by branch and year. Figures here are indicative summaries commonly reported in media summaries for recent cycles - verify branch-wise tables in IIT Delhi official placement reports."
+  },
+  "alumni": [
+    {
+      "name": "Raghuram Rajan",
+      "field": "Economics / public policy",
+      "achievements": "Former Governor, Reserve Bank of India; noted economist and author."
+    },
+    {
+      "name": "C. P. Gurnani",
+      "field": "Business / technology leadership",
+      "achievements": "Former CEO & MD, Tech Mahindra; long career in IT services."
+    },
+    {
+      "name": "Krishnamurthy Subramanian",
+      "field": "Economics / policy",
+      "achievements": "Former Chief Economic Adviser to the Government of India; academic and researcher."
+    },
+    {
+      "name": "Sachin Bansal",
+      "field": "Entrepreneurship / technology",
+      "achievements": "Co-founded Flipkart; prominent Indian startup ecosystem figure."
+    }
+  ],
+  "admission": {
+    "process_steps": [
+      "Register and appear for JEE (Main), qualify for JEE (Advanced).",
+      "Appear for JEE (Advanced) and obtain a rank within the eligible pool.",
+      "Participate in JoSAA / CSAB counselling for seat allocation to IIT Delhi programmes.",
+      "Complete reporting, document verification, fee payment, and enrolment as per institute schedule."
+    ],
+    "eligibility": {
+      "undergraduate": "10+2 with Physics, Chemistry, Mathematics; minimum marks in 12th and other criteria as per JEE / JoSAA rules for the admission year.",
+      "postgraduate": "Relevant bachelor’s degree with valid GATE / CEED / CAT / institute test scores as applicable to the programme."
+    },
+    "entrance_exams": [
+      "JEE Main and JEE Advanced (for B.Tech / integrated first-degree programmes through JoSAA)",
+      "GATE / CEED / CAT / department tests for PG programmes as per programme brochure"
+    ],
+    "important_dates_note": "Dates change every year. Follow JoSAA and IIT Delhi admission portals for registration, counselling rounds, and fee payment deadlines."
+  },
+  "campus": {
+    "hostel": "Residential hostels on campus with mess facilities; allocation rules published for each semester.",
+    "library": "Central library with extensive digital and print resources.",
+    "labs": "Departmental and interdisciplinary labs, research centres, and central workshops.",
+    "sports": "Sports complex, courts, and annual inter-hostel / inter-IIT events."
+  },
+  "faculty": {
+    "overview": "IIT Delhi has multiple departments and centres; faculty profiles and research areas are listed on departmental websites.",
+    "departments": [
+      "Computer Science and Engineering",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Chemical Engineering",
+      "Mathematics",
+      "Physics",
+      "Textile and Fibre Engineering",
+      "Management Studies",
+      "Humanities and Social Sciences"
+    ]
+  },
+  "student_life": {
+    "clubs": [
+      "Technical clubs, coding groups, robotics, and departmental societies",
+      "Cultural, music, dance, drama, and literary societies",
+      "Sports and fitness clubs"
+    ],
+    "events": [
+      "Rendezvous (cultural)",
+      "Tryst (technical)",
+      "Department fests and inter-college competitions"
+    ]
+  },
+  "safety_parent_info": {
+    "campus_security": "Campus security and entry protocols as per institute rules.",
+    "anti_ragging": "Anti-ragging measures and committees as per national regulations and IIT Delhi norms."
+  }
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Empty = auto: same origin on the app port (8765); otherwise http://127.0.0.1:8765. Must match PORT in main.py. -->
+    <meta name="chatbot-api-base" content="" />
+    <title>College Information Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <div id="api-banner" class="api-banner hidden" role="status" aria-live="polite"></div>
+
+      <header class="header">
+        <div class="brand">
+          <span class="logo" aria-hidden="true">◆</span>
+          <div>
+            <h1>College Information Chatbot</h1>
+            <p class="tagline">Official-style answers from your configured knowledge base</p>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="pill">Real-time (Groq)</span>
+          <span class="pill subtle">Facts from <code>knowledge_base.json</code> · key in <code>.env</code></span>
+        </div>
+      </header>
+
+      <main class="main">
+        <aside class="sidebar" aria-label="Quick prompts">
+          <h2>Try asking</h2>
+          <ul class="prompts">
+            <li><button type="button" class="prompt-btn" data-msg="What courses do you offer?">Courses & programs</button></li>
+            <li><button type="button" class="prompt-btn" data-msg="What is the fee structure and scholarships?">Fees & scholarships</button></li>
+            <li><button type="button" class="prompt-btn" data-msg="What are average, median and highest packages and top recruiters?">Placements</button></li>
+            <li><button type="button" class="prompt-btn" data-msg="Explain the admission process, eligibility and entrance exams.">Admissions</button></li>
+            <li><button type="button" class="prompt-btn" data-msg="I am a parent: tell me about safety, fees and outcomes.">Parent focus</button></li>
+          </ul>
+        </aside>
+
+        <section class="chat-panel">
+          <div id="messages" class="messages" role="log" aria-live="polite"></div>
+          <form id="chat-form" class="composer">
+            <label class="sr-only" for="user-input">Your question</label>
+            <textarea
+              id="user-input"
+              rows="2"
+              placeholder="Ask about admissions, fees, placements, campus…"
+              autocomplete="off"
+            ></textarea>
+            <button type="submit" class="send-btn">Send</button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>
+          Replies stream from Groq using your <code>GROQ_API_KEY</code> in <code>.env</code>, grounded on <code>knowledge_base.json</code>. Without a key, the server falls back to rule-based answers only.
+        </p>
+      </footer>
+    </div>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
